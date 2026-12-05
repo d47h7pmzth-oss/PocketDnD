@@ -23,7 +23,7 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Pocket Player &amp; Pocket DM">
     <meta property="og:title" content="Pocket Player &amp; Pocket DM | 5e Character Sheet &amp; DM Toolkit">
-    <meta property="og:description" content="Lose the math. Keep the magic. Two companion apps for players and DMs, now in closed beta.">
+    <meta property="og:description" content="Lose the math. Keep the magic. Two companion apps for players and DMs. Pocket DM is out now on the App Store.">
     <meta property="og:url" content="https://pocketdnd.com/">
     <meta property="og:image" content="https://pocketdnd.com/playerdice.png">
 
@@ -434,6 +434,41 @@
             .readout { border-left: none; border-top: 1px solid var(--tray-line); padding: 4px 0 0 0; width: 100%; }
         }
 
+        /* ============ Get the app (launch) ============ */
+        .get-section {
+            padding: 20px 20px 0 20px;
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        .get-box {
+            --accent: #ffbf5c;
+            padding: 36px 30px;
+            max-width: 520px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        .get-box h4 {
+            font-family: 'Cinzel', Georgia, serif;
+            color: #FFFFFF;
+            font-size: 22px;
+            letter-spacing: 0.5px;
+            margin: 0 0 10px 0;
+        }
+        .get-box p { margin: 0 0 22px 0; font-size: 15px; color: #E2DCDA; font-weight: 300; line-height: 1.6; }
+        .store-badge { display: inline-block; text-decoration: none; }
+        .store-badge img { height: 54px; width: auto; display: block; }
+        .store-fallback {
+            display: none;
+            padding: 14px 26px;
+            border: 1px solid #ffbf5c;
+            border-radius: 12px;
+            color: #ffbf5c;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+        .get-small { font-size: 12px; color: #8E827B; margin: 16px 0 0 0 !important; }
+
         /* ============ Beta / subscribe section ============ */
         .beta-section {
             padding: 60px 20px 80px 20px;
@@ -745,13 +780,26 @@
         </p>
     </main>
 
-    <!-- BETA SIGNUP (MailerLite form 197140170416326550) -->
+    <!-- GET POCKET DM (launch). Apple ID filled in (6802030680). -->
+    <section class="get-section" id="get-pocket-dm">
+        <div class="get-box arc-card beta-glow">
+            <h4>Pocket DM is out now</h4>
+            <p>Free to download on iPhone and iPad. Run initiative, scan stat blocks, plan your loot and beam it to your players by QR code.</p>
+            <a class="store-badge" href="https://apps.apple.com/app/id6802030680" target="_blank" rel="noopener">
+                <img src="app-store-badge.svg" onerror="this.onerror=null;this.src='images/app-store-badge.svg';this.onerror=function(){this.style.display='none';this.nextElementSibling.style.display='inline-block';}" alt="Download Pocket DM on the App Store">
+                <span class="store-fallback">Download on the App Store</span>
+            </a>
+            <p class="get-small">Optional one-time upgrades inside the app. No subscriptions, no ads.</p>
+        </div>
+    </section>
+
+    <!-- LIST SIGNUP (MailerLite form 197140170416326550): now for Pocket Player and Android -->
     <section class="beta-section">
         <div id="mlb2-45343433" class="cta-box arc-card beta-glow ml-form-embedContainer ml-subscribe-form ml-subscribe-form-45343433">
             <div class="ml-form-embedBody row-form">
                 <div class="ml-form-embedContent">
-                    <h4>Join the closed beta</h4>
-                    <p>Pocket Player and Pocket DM are both in beta on iPhone and Android. Sign up and we'll send you the download links, so grab one app or both and help shape what comes next.</p>
+                    <h4>Coming next</h4>
+                    <p>Pocket Player, our character sheet app for players, and the Android versions are on their way. Add your email and we'll tell you the moment they're ready.</p>
                 </div>
 
                 <form class="ml-block-form form-group" action="https://assets.mailerlite.com/jsonp/2603686/forms/197140170416326550/subscribe" data-code="" method="post" target="_blank">
@@ -764,7 +812,7 @@
                     </div>
                     <input type="hidden" name="ml-submit" value="1">
                     <div class="ml-form-embedSubmit">
-                        <button type="submit" class="btn primary">Request Beta Access</button>
+                        <button type="submit" class="btn primary">Notify Me</button>
                         <button disabled="disabled" style="display: none;" type="button" class="btn loading">
                             <div class="ml-form-embedSubmitLoad"></div>
                             <span class="sr-only">Loading...</span>
@@ -774,16 +822,16 @@
                 </form>
 
                 <p class="delivery-note">
-                    Invites send instantly. Check Junk / Spam if nothing lands in a few seconds.
+                    Check Junk / Spam if our confirmation doesn't land in a few seconds.
                 </p>
                 <p class="privacy-note">
-                    Your email is only used for beta invites and updates. Never sold or shared. <a href="privacy.html">Privacy policy</a>
+                    Your email is only used to tell you when the apps launch, plus the odd update. Never sold or shared. <a href="privacy.html">Privacy policy</a>
                 </p>
             </div>
             <div class="ml-form-successBody row-success" style="display: none">
                 <div class="ml-form-successContent">
                     <h4>You're in.</h4>
-                    <p>Check your inbox. Your download links for iPhone and Android are on their way.</p>
+                    <p>Check your inbox. We'll email you as soon as the next app is ready.</p>
                 </div>
             </div>
         </div>
