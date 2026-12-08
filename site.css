@@ -666,5 +666,17 @@
         .faq-item:first-of-type { border-top: 0; }
         .faq-item h3 { font-family: 'Cinzel', Georgia, serif; color: #FFFFFF; font-size: 19px; margin: 0 0 8px 0; letter-spacing: 0.3px; }
         .faq-item p { margin-bottom: 14px; }
+        .taster { max-width: 640px; margin: 22px auto 0 auto; padding: 30px 26px; text-align: center; --accent: #ffbf5c; }
+        .taster .kicker { font-size: 12px; letter-spacing: 3px; text-transform: uppercase; color: #ffbf5c; margin: 0 0 14px 0; font-weight: 700; }
+        .taster blockquote { margin: 0 0 22px 0; font-family: 'Cinzel', Georgia, serif; font-size: 21px; line-height: 1.55; color: #FFFFFF; min-height: 4.6em; display: flex; align-items: center; justify-content: center; }
+        .taster-btn { font-family: inherit; font-size: 15px; font-weight: 700; letter-spacing: 0.4px; color: #1a1209; background: #ffbf5c; border: 0; border-radius: 12px; padding: 12px 26px; cursor: pointer; }
+        .taster-btn:hover { background: #ffd08a; }
+        .taster-btn:focus-visible { outline: 2px solid #FFFFFF; outline-offset: 3px; }
+        .taster .more { margin: 20px 0 0 0; font-size: 14px; color: #8E827B; }
+        .principles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin: 22px 0 6px 0; }
+        .principles div { padding: 18px 18px 6px 18px; border: 1px solid rgba(210, 163, 107, 0.25); border-radius: 14px; background: rgba(255, 255, 255, 0.02); }
+        .principles h3 { font-family: 'Cinzel', Georgia, serif; color: #FFFFFF; font-size: 17px; margin: 0 0 8px 0; }
+        .principles p { font-size: 15px; }
+        @media (max-width: 720px) { .principles { grid-template-columns: 1fr; } }
         .breadcrumb { font-size: 13px; color: #8E827B; text-align: center; margin: 0 0 8px 0; }
         .breadcrumb a { color: #D2A36B; text-decoration: none; }
