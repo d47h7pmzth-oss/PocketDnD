@@ -23,7 +23,7 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Pocket Player &amp; Pocket DM">
     <meta property="og:title" content="Pocket Player &amp; Pocket DM | 5e Character Sheet &amp; DM Toolkit">
-    <meta property="og:description" content="Lose the math. Keep the magic. Two companion apps for players and DMs. Pocket DM is out now on the App Store.">
+    <meta property="og:description" content="Lose the math. Keep the magic. Two companion apps for players and DMs. Pocket Player and Pocket DM are both out now on the App Store.">
     <meta property="og:url" content="https://pocketdnd.com/">
     <meta property="og:image" content="https://pocketdnd.com/playerdice.png">
 
@@ -468,6 +468,13 @@
             letter-spacing: 0.5px;
         }
         .get-small { font-size: 12px; color: #8E827B; margin: 16px 0 0 0 !important; }
+        .get-section.get-both { max-width: 1040px; }
+        .get-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: stretch; }
+        .get-grid .get-box { max-width: none; margin: 0; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; }
+        .get-grid .get-box p:not(.get-small):not(.get-kicker) { flex: 1; }
+        .get-kicker { font-size: 12px; letter-spacing: 3px; text-transform: uppercase; color: var(--accent); margin: 0 0 10px 0 !important; font-weight: 700; }
+        .get-heading { font-family: 'Cinzel', Georgia, serif; color: #FFFFFF; font-size: 26px; margin: 0 0 12px 0; }
+        @media (max-width: 760px) { .get-grid { grid-template-columns: 1fr; } }
 
         /* ============ Beta / subscribe section ============ */
         .beta-section {
@@ -780,16 +787,29 @@
         </p>
     </main>
 
-    <!-- GET POCKET DM (launch). Apple ID filled in (6802030680). -->
-    <section class="get-section" id="get-pocket-dm">
-        <div class="get-box arc-card beta-glow">
-            <h4>Pocket DM is out now</h4>
-            <p>Free to download on iPhone and iPad. Run initiative, scan stat blocks, plan your loot and beam it to your players by QR code.</p>
-            <a class="store-badge" href="https://apps.apple.com/app/id6802030680" target="_blank" rel="noopener">
-                <img src="app-store-badge.svg" onerror="this.onerror=null;this.src='images/app-store-badge.svg';this.onerror=function(){this.style.display='none';this.nextElementSibling.style.display='inline-block';}" alt="Download Pocket DM on the App Store">
-                <span class="store-fallback">Download on the App Store</span>
-            </a>
-            <p class="get-small">Optional one-time upgrades inside the app. No subscriptions, no ads.</p>
+    <!-- GET THE APPS (launch): Pocket Player 6802028734, Pocket DM 6802030680 -->
+    <section class="get-section get-both" id="get-the-apps">
+        <div class="get-grid">
+            <div class="get-box arc-card beta-glow" style="--accent: #8f95ee;">
+                <p class="get-kicker">For players</p>
+                <h4 class="get-heading">Pocket Player</h4>
+                <p>Free to download on iPhone and iPad. A 5e character sheet that does the maths for you, with multiclassing, spells, inventory and a dice tray for the table.</p>
+                <a class="store-badge" href="https://apps.apple.com/app/id6802028734" target="_blank" rel="noopener">
+                    <img src="app-store-badge.svg" onerror="this.onerror=null;this.src='images/app-store-badge.svg';this.onerror=function(){this.style.display='none';this.nextElementSibling.style.display='inline-block';}" alt="Download Pocket Player on the App Store">
+                    <span class="store-fallback">Download on the App Store</span>
+                </a>
+                <p class="get-small">Optional in-app purchases.</p>
+            </div>
+            <div class="get-box arc-card beta-glow" style="--accent: #ffbf5c;">
+                <p class="get-kicker">For Dungeon Masters</p>
+                <h4 class="get-heading">Pocket DM</h4>
+                <p>Free to download on iPhone and iPad. Run initiative, scan stat blocks, plan your loot and beam it to your players by QR code.</p>
+                <a class="store-badge" href="https://apps.apple.com/app/id6802030680" target="_blank" rel="noopener">
+                    <img src="app-store-badge.svg" onerror="this.onerror=null;this.src='images/app-store-badge.svg';this.onerror=function(){this.style.display='none';this.nextElementSibling.style.display='inline-block';}" alt="Download Pocket DM on the App Store">
+                    <span class="store-fallback">Download on the App Store</span>
+                </a>
+                <p class="get-small">Optional one-time upgrades inside the app. No subscriptions, no ads.</p>
+            </div>
         </div>
     </section>
 
@@ -799,7 +819,7 @@
             <div class="ml-form-embedBody row-form">
                 <div class="ml-form-embedContent">
                     <h4>Coming next</h4>
-                    <p>Pocket Player, our character sheet app for players, and the Android versions are on their way. Add your email and we'll tell you the moment they're ready.</p>
+                    <p>The Android versions of Pocket Player and Pocket DM are on their way. Add your email and we'll tell you the moment they're ready.</p>
                 </div>
 
                 <form class="ml-block-form form-group" action="https://assets.mailerlite.com/jsonp/2603686/forms/197140170416326550/subscribe" data-code="" method="post" target="_blank">
@@ -831,7 +851,7 @@
             <div class="ml-form-successBody row-success" style="display: none">
                 <div class="ml-form-successContent">
                     <h4>You're in.</h4>
-                    <p>Check your inbox. We'll email you as soon as the next app is ready.</p>
+                    <p>Check your inbox. We'll email you as soon as the Android apps are ready.</p>
                 </div>
             </div>
         </div>
